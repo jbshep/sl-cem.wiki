@@ -1,6 +1,12 @@
 Hello, BVU sl-cem developers.
 
-You'll need to be familiar with JavaScript and the Google Maps API to participate.
+You'll need to be familiar with JavaScript and the Google Maps API to participate in this project.
+
+Here are some links to help you study.
+
+JavaScript:
+* [Learn JavaScript](http://www.learn-js.org/)
+* [W3Schools JavaScript](http://www.w3schools.com/js/default.asp)
 
 Here are some Google Maps API links to study.
 * [W3Schools Interactive Google Map API Tutorial](http://www.w3schools.com/googleapi/default.asp)
