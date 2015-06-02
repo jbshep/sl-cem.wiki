@@ -8,6 +8,6 @@ JavaScript:
 * [Learn JavaScript](http://www.learn-js.org/)
 * [W3Schools JavaScript](http://www.w3schools.com/js/default.asp)
 
-Here are some Google Maps API links to study.
+Google Maps API:
 * [W3Schools Interactive Google Map API Tutorial](http://www.w3schools.com/googleapi/default.asp)
 * [Google Map API Documentation for Developers](https://developers.google.com/maps/documentation/javascript/tutorial)
